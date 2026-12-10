@@ -219,7 +219,7 @@ export const MY_ACHIEVEMENTS: IAchievement[] = [
         title: '11 Badges on LeetCode',
         platform: 'LeetCode',
         description:
-            'Achieved 9 badges on LeetCode across multiple domains and competitive programming challenges.',
+            'Achieved 11 badges on LeetCode across multiple domains and competitive programming challenges.',
         date: 'Mar 2026',
         link: 'https://leetcode.com/u/Hariom06/',
     },
