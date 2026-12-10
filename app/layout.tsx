@@ -29,8 +29,8 @@ const robotoFlex = Roboto_Flex({
 });
 
 export const metadata: Metadata = {
-    title: 'Portfolio - Hari Om Verma Islam',
-    description: 'Personal portfolio of Hari Om Verma Islam',
+    title: 'Portfolio - Hari Om Verma',
+    description: 'Personal portfolio of Hari Om Verma',
 };
 
 export default function RootLayout({
