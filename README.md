@@ -1,40 +1,43 @@
-# 🚀 My Portfolio Website
+# Hari Om Verma — Portfolio
 
-![image](https://github.com/user-attachments/assets/ade45c4b-b2cb-46cb-b8a6-31cad3bd0c5a)
+My personal portfolio website, showcasing my projects, skills, education, certificates and achievements.
 
-[Checkout the initial design here](https://www.figma.com/design/56hODoGFDzZfZduBPfQeBg/New-Portfolio?node-id=18-1550&t=73vRMGTW0gspTSND-1)
+## About Me
 
-## 🚨 Forking this repo (please read!)
+I'm a full-stack developer working mainly with the MERN stack, Next.js and TypeScript. I enjoy building complete products, from REST APIs and authentication to polished, animated frontends.
 
-Many people have contacted me asking me if they can use this code for their own website, and the answer to that question is usually **yes, with attribution**.
+- **GitHub:** [Hari06om](https://github.com/Hari06om)
+- **LinkedIn:** [hari-om-verma20](https://www.linkedin.com/in/hari-om-verma20/)
+- **LeetCode:** [Hariom06](https://leetcode.com/Hariom06/) (350+ problems solved)
 
-I value keeping my site open source, but as you all know, _**plagiarism is bad**_. It's always disheartening whenever I find that someone has copied my site without giving me credit. I spent a non-trivial amount of effort building and designing this iteration of my website, and I am proud of it! All I ask of you all is to not claim this effort as your own.
+## Featured Projects
 
-Please also note that I did not build this site with the intention of it being a starter theme, so if you have questions about implementation, please refer to the [Next.js docs](https://nextjs.org/docs).
+- **TalentIQ:** a technical interview platform with an in-browser code editor, real-time chat and video rooms. [Live](https://talent-iq-pearl.vercel.app) · [Code](https://github.com/Hari06om/talent-IQ)
+- **Nutrition Tracker**
+- **Personal Finance Manager**
+- **Fruit Selling Website**
 
-If you like my work, give it a star⭐.
+## Tech Stack
 
-### TL;DR
+- **Framework:** Next.js 15 (App Router), React 19, TypeScript
+- **Styling:** Tailwind CSS
+- **Animation:** GSAP, Lenis smooth scrolling
 
-Yes, you can fork this repo. Please give me proper credit by linking back to [tajmirul.site](https://tajmirul.site/). Thanks!
-
-## 🛠 Installation & Set Up
-
-First, run the development server:
+## Running Locally
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-## 🤝 Contributing
-If you'd like to contribute or suggest improvements, feel free to open an issue or submit a pull request. All contributions are welcome!
+All site content (projects, skills, certificates, achievements) is stored in [`lib/data.ts`](lib/data.ts).
 
-## Credit
-_This readme is inspired from [Brittany Chiang's github](https://github.com/bchiang7/v4)_
+## Credits
 
-## 📄 License
-This project is open source and available under the [MIT License](https://github.com/Tajmirul/portfolio-2.0/blob/main/LICENSE).
-# Portfolio
+This site is based on the open-source [portfolio-2.0](https://github.com/Tajmirul/portfolio-2.0) template by [Tajmirul Islam](https://tajmirul.site/), customized with my own content.
+
+## License
+
+Available under the [MIT License](LICENSE).
