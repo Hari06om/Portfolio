@@ -116,7 +116,7 @@ An AI-powered investment research platform that turns a company name or ticker i
     {
         title: 'Nutrition Tracker',
         slug: 'nutrition-tracker',
-        sourceCode: 'https://github.com/Hari06om',
+        sourceCode: 'https://github.com/Hari06om/NutritionTracker_',
         year: 2025,
         description: `
 A comprehensive Android nutrition tracking app with customizable calorie/protein goals, real-time progress visualization, and quick-add functionality supporting seamless daily intake logging.<br/><br/>
