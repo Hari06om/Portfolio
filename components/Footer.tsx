@@ -49,7 +49,7 @@ const Footer = async () => {
 
                     {/* Note: If you are not Hari Om Verma, use this copyright message instead */}
                     {/* <a href='https://www.me.toinfinite.dev/' className="leading-none text-muted-foreground hover:underline hover:text-white">
-                        Design & built by Hari Om Verma Islam <br />
+                        Design & built by Hari Om Verma <br />
                         Revised by YOUR NAME
 
                         <div className="flex items-center justify-center gap-5 pt-1">
