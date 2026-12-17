@@ -2,6 +2,8 @@
 
 My personal portfolio website, showcasing my projects, skills, education, certificates and achievements.
 
+**Live site:** [hariohmverma.vercel.app](https://hariohmverma.vercel.app/)
+
 ## About Me
 
 I'm a full-stack developer working mainly with the MERN stack, Next.js and TypeScript. I enjoy building complete products, from REST APIs and authentication to polished, animated frontends.
