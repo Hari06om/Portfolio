@@ -80,6 +80,7 @@ A full-stack technical interview platform with 15+ features including a VSCode-p
         title: 'Investment Research Agent',
         slug: 'investment-research-agent',
         liveUrl: 'https://investementresearch.vercel.app/',
+        sourceCode: 'https://github.com/Hari06om/Research_Desk',
         year: 2026,
         description: `
 An AI-powered investment research platform that turns a company name or ticker into a decision-ready investment brief, covering financial signals, market news, risk factors and a recommendation.<br/><br/>
@@ -89,7 +90,20 @@ An AI-powered investment research platform that turns a company name or ticker i
   <li>Implemented user accounts with login and profiles, plus a contact form that routes enquiries by topic.</li>
 </ul>`,
         role: `Full-Stack Developer — designed and built the research agent, frontend UI, authentication and deployment on Vercel.`,
-        techStack: ['AI Agent', 'LLM', 'Vercel'],
+        techStack: [
+            'React',
+            'Vite',
+            'Tailwind CSS',
+            'Node.js',
+            'Express.js',
+            'LangGraph',
+            'LangChain',
+            'Groq',
+            'Tavily',
+            'MongoDB',
+            'Zod',
+            'Vercel',
+        ],
         thumbnail: '/projects/thumbnail/researchmain.png',
         longThumbnail: '/projects/long/researchmain.png',
         images: [
