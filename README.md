@@ -13,9 +13,10 @@ I'm a full-stack developer working mainly with the MERN stack, Next.js and TypeS
 ## Featured Projects
 
 - **TalentIQ:** a technical interview platform with an in-browser code editor, real-time chat and video rooms. [Live](https://talent-iq-pearl.vercel.app) · [Code](https://github.com/Hari06om/talent-IQ)
-- **Nutrition Tracker**
-- **Personal Finance Manager**
-- **Fruit Selling Website**
+- **Investment Research Agent:** an AI agent for investment research. [Live](https://investementresearch.vercel.app/)
+- **Nutrition Tracker:** an Android app for tracking calorie and protein goals, with real-time progress.
+- **Personal Finance Manager:** a Java Swing desktop app for transactions, budgets and reports. [Demo](https://www.linkedin.com/posts/hari-om-verma20_javadeveloper-personalfinance-javaswing-ugcPost-7348989358915362817-381D/) · [Code](https://github.com/Hari06om/Personal-Finance-Manager)
+- **Fruit Selling Website:** an online fruit store. [Live](https://fruits00main.netlify.app/) · [Code](https://github.com/Hari06om/FruitSelling)
 
 ## Tech Stack
 
