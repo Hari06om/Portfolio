@@ -77,6 +77,29 @@ A full-stack technical interview platform with 15+ features including a VSCode-p
         ],
     },
     {
+        title: 'Investment Research Agent',
+        slug: 'investment-research-agent',
+        liveUrl: 'https://investementresearch.vercel.app/',
+        year: 2026,
+        description: `
+An AI-powered investment research platform that turns a company name or ticker into a decision-ready investment brief, covering financial signals, market news, risk factors and a recommendation.<br/><br/>
+<ul>
+  <li>Built an agent workflow that gathers news coverage, synthesizes a research brief, weighs the decision and runs a self-check on its verdict, with live progress shown to the user.</li>
+  <li>Added a comparison mode that reviews two companies side by side to show which looks stronger on the latest signals, verdicts and momentum.</li>
+  <li>Implemented user accounts with login and profiles, plus a contact form that routes enquiries by topic.</li>
+</ul>`,
+        role: `Full-Stack Developer — designed and built the research agent, frontend UI, authentication and deployment on Vercel.`,
+        techStack: ['AI Agent', 'LLM', 'Vercel'],
+        thumbnail: '/projects/thumbnail/researchmain.png',
+        longThumbnail: '/projects/long/researchmain.png',
+        images: [
+            '/projects/images/researchmain.png',
+            '/projects/images/resarch.png',
+            '/projects/images/resarch3.png',
+            '/projects/images/resarch4.png',
+        ],
+    },
+    {
         title: 'Nutrition Tracker',
         slug: 'nutrition-tracker',
         sourceCode: 'https://github.com/Hari06om',
